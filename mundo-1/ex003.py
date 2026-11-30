@@ -1,0 +1,11 @@
+p = input('Digite algo: ')
+a = p
+print('O tipo priimitivo dessa variavel é', type(p))
+print('É um número?', p.isnumeric())
+print('É alfabetico?', p.isalpha())
+print('Esta em maiusculo?', p.isupper())
+print('Está em minusculo?', p.islower())
+print('É alfanumerico?', p.isalnum())
+print('Só tem espaço?', p.isspace())
+print('Está capitalizada?', p.istitle())
+print('A VARIAVEL {} É UM NÚMERO? '.format(a), a.isnumeric())

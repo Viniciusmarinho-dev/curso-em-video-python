@@ -1,0 +1,6 @@
+numero = input('Digite um número entre [0 a 9999]: ')
+numero = '{:0>4}'.format(numero)
+print('unidade:', numero[3])
+print('dezena:', numero[2])
+print('centena:', numero[1])
+print('milhar:', numero[0])

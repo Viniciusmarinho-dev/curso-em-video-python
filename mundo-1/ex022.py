@@ -1,0 +1,6 @@
+nome = input('Digite o seu nome completo: ')
+print('Seu nome completo em letras maiusculas fica {} '.format(nome.upper()))
+print('Seu nome completo em letras minusculas fica {} '.format(nome.lower()))
+nome_dividido = nome.split()
+print('Seu nome tem ao todo {}.'.format(len(''.join(nome_dividido))))
+print('Seu primeiro nome é {}, e ele tem {} letras. '.format(nome_dividido[0], len(nome_dividido[0])))

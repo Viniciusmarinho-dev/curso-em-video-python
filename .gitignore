@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+.venv/
+venv/
+
+# PyCharm / VS Code
+.idea/
+.vscode/
+
+# Arquivos de mídia usados localmente
+*.mp3
